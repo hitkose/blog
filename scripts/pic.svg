@@ -1,0 +1,10 @@
+<svg class="pic" viewBox="0 0 700 306" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="700" height="306" fill="#151a16"/>
+      <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-10 70 H210 Q240 70 255 95 L330 215 Q345 240 375 240 H710" stroke="#E60012"/>
+        <path d="M-10 255 H160 Q190 255 205 230 L300 80 Q315 55 345 55 H710" stroke="#0072BC"/>
+        <path d="M120 -10 V120 Q120 150 150 150 H560 Q590 150 590 180 V320" stroke="#F39800"/>
+        <path d="M450 -10 V60 Q450 90 480 105 L710 200" stroke="#8e44ad" stroke-dasharray="2 12"/>
+      </g>
+      <g fill="#fff" stroke="#151a16" stroke-width="4"><circle cx="120" cy="150" r="11"/><circle cx="290" cy="150" r="13"/><circle cx="440" cy="150" r="11"/><circle cx="590" cy="150" r="11"/></g>
+    </svg>
